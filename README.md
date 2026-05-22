@@ -1,4 +1,4 @@
-\# CryptoVentures DAO Governance System
+# CryptoVentures DAO Governance System
 
 
 
@@ -6,41 +6,41 @@ A decentralized governance system for managing treasury allocations and investme
 
 
 
-\## Features
+## Features
 
 
 
-\- Proposal creation and execution
+- Proposal creation and execution
 
-\- Weighted voting system
+- Weighted voting system
 
-\- Treasury management
+- Treasury management
 
-\- Role-based access control
+- Role-based access control
 
-\- Timelock security
+- Timelock security
 
-\- Delegated voting support
-
-
-
-\## Tech Stack
+- Delegated voting support
 
 
 
-\- Solidity
-
-\- Hardhat
-
-\- TypeScript
-
-\- OpenZeppelin
-
-\- Ethers.js
+## Tech Stack
 
 
 
-\## Project Structure
+- Solidity
+
+- Hardhat
+
+- TypeScript
+
+- OpenZeppelin
+
+- Ethers.js
+
+
+
+## Project Structure
 
 
 
@@ -60,7 +60,7 @@ test/
 
 
 
-\## Installation
+## Installation
 
 
 
@@ -72,7 +72,7 @@ npm install
 
 
 
-\## Compile Contracts
+## Compile Contracts
 
 
 
@@ -84,7 +84,7 @@ npx hardhat compile
 
 
 
-\## Start Local Blockchain
+## Start Local Blockchain
 
 
 
@@ -96,7 +96,7 @@ npx hardhat node
 
 
 
-\## Deploy Contracts
+## Deploy Contracts
 
 
 
@@ -108,7 +108,7 @@ npx hardhat run scripts/deploy.ts --network localhost
 
 
 
-\## Run Tests
+## Run Tests
 
 
 
